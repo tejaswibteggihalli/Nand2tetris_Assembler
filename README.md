@@ -1,3 +1,5 @@
+###All code in this repository is handwritten without any LLM assistance other than the README and commit messages###
+
 # Hack Assembler
 
 A from-scratch, two-pass assembler for the **Hack machine language**, written in Python as part of [nand2tetris](https://www.nand2tetris.org/) (Project 6). Translates `.asm` source files into 16-bit binary `.hack` machine code that runs on the Hack CPU built earlier in the course.
